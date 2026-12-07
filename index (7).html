@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prem Shah | Aspiring UI/UX Designer</title>
+<meta name="description" content="Portfolio of Prem Shah, a fresher and aspiring UI/UX designer. Three self-initiated concept case studies: SkillSwap, BudgetBuddy and QueueLess.">
+<meta property="og:title" content="Prem Shah | Aspiring UI/UX Designer">
+<meta property="og:description" content="Concept case studies and design process from an aspiring UI/UX designer.">
+<meta name="theme-color" content="#16171a">
+<style>
+:root{--bg:#16171a;--bg2:#1f2125;--ink:#f1eee7;--mute:#a7a59e;--line:#34363b;--acc:#c6f24e;--accink:#16171a;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--acc);color:var(--accink);padding:8px 12px;z-index:99}
+h1,h2,h3,blockquote,.big{font-family:var(--serif);font-weight:500;line-height:1.12;letter-spacing:-.01em}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px var(--pad);background:rgba(22,23,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{font:600 1.25rem var(--serif);text-decoration:none}
+nav{display:flex;gap:28px;align-items:center}
+nav a:not(.btn){text-decoration:none;color:var(--mute);font-size:.95rem;transition:color .2s}
+nav a:not(.btn):hover{color:var(--ink)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:6px auto}
+.btn{display:inline-block;background:var(--acc);color:var(--accink);font-weight:600;padding:14px 26px;border-radius:999px;text-decoration:none;border:1px solid var(--acc);transition:transform .2s,background .2s;cursor:pointer;font-size:1rem}
+.btn:hover{transform:translateY(-2px)}
+.btn-sm{padding:8px 18px;font-size:.9rem}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,90px);align-items:center;min-height:calc(100vh - 70px);padding:56px var(--pad)}
+.avail{display:inline-flex;align-items:center;gap:10px;color:var(--mute);font-size:.95rem;border:1px solid var(--line);padding:6px 14px;border-radius:999px}
+.avail i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+h1{font-size:clamp(2.3rem,5.6vw,4.6rem);margin:26px 0 24px}
+h1 em{font-style:italic;color:var(--acc)}
+.lead{max-width:34em;color:var(--mute);font-size:1.12rem}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-art{position:relative;height:420px}
+.sheet{position:absolute;width:210px;height:340px;border-radius:26px;padding:22px 18px;display:flex;flex-direction:column;gap:12px}
+.wire{left:0;top:30px;border:1.5px dashed #62656c;transform:rotate(-5deg)}
+.wire b{height:14px;width:55%;background:#3a3d43;border-radius:4px}
+.wire span{height:44px;background:#2a2c31;border-radius:8px}
+.wire .row{display:flex;gap:10px}.wire u{flex:1;height:60px;background:#2a2c31;border-radius:8px}
+.wire .bar{margin-top:auto;height:40px;border:1.5px dashed #62656c;border-radius:8px}
+.ui{right:0;top:0;background:var(--ink);color:#1c1d20;transform:rotate(4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.6);animation:settle .9s .2s both cubic-bezier(.2,.8,.2,1)}
+@keyframes settle{from{transform:rotate(14deg) translate(30px,20px);opacity:0}}
+.ui b{font:600 1.4rem var(--serif)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips i{font-style:normal;font-size:.75rem;background:#dcd8cd;padding:3px 10px;border-radius:99px}
+.ui .card{height:56px;background:#e6e2d8;border-radius:12px}
+.ui .bar{margin-top:auto;background:#16171a;color:var(--acc);text-align:center;padding:11px;border-radius:12px;font-size:.85rem;font-weight:600}
+.cap{position:absolute;left:0;bottom:0;color:var(--mute);font-size:.85rem;max-width:20em}
+.sec{padding:clamp(64px,10vw,130px) var(--pad);border-top:1px solid var(--line)}
+.sec>h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:36px;max-width:18em}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,6vw,90px)}
+.big{font-size:clamp(1.5rem,2.8vw,2.2rem)}
+.prose p+p{margin-top:1em}.prose{color:var(--mute);max-width:38em}
+.note{color:var(--mute);margin:-14px 0 40px;max-width:40em}
+.projects{display:grid;gap:22px}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px);text-align:left;color:inherit;font:inherit;cursor:pointer;transition:border-color .25s,transform .25s}
+.proj:hover{border-color:var(--acc);transform:translateY(-3px)}
+.proj:nth-child(even) .pv{order:2}
+.proj h3{font-size:clamp(1.7rem,3vw,2.4rem);margin:8px 0 12px}
+.proj .cat{color:var(--acc);font-size:.9rem}
+.proj p{color:var(--mute)}
+.proj .more{display:inline-block;margin-top:18px;border-bottom:1px solid var(--acc);padding-bottom:2px}
+.tag{display:inline-block;font-size:.8rem;border:1px solid var(--line);padding:2px 10px;border-radius:99px;color:var(--mute);margin-top:14px}
+.pv{display:flex;gap:14px;justify-content:center;background:#121316;border-radius:16px;padding:24px 10px;overflow:hidden}
+.pv .ph:nth-child(2){margin-top:20px}.pv .ph:nth-child(3){display:none}
+.ph{width:150px;flex:none;background:#f1eee7;color:#1c1d20;border-radius:22px;padding:14px 12px;display:flex;flex-direction:column;gap:8px;min-height:270px;font-size:.72rem;line-height:1.3;border:5px solid #0c0c0e}
+.ph h4{font:600 1rem var(--serif)}
+.ph .c{display:flex;gap:4px;flex-wrap:wrap}.ph .c i{font-style:normal;background:#dcd8cd;padding:2px 7px;border-radius:99px;font-size:.62rem}
+.ph .r{background:#e4e0d6;border-radius:10px;padding:7px 8px}.ph .r small{display:block;color:#5b5a56;font-size:.62rem}
+.ph .b{margin-top:auto;background:#16171a;color:var(--acc);text-align:center;border-radius:10px;padding:8px;font-weight:600}
+.ph.wf{background:transparent;color:#a7a59e;border:1.5px dashed #62656c}
+.ph.wf h4{font-family:var(--sans);font-size:.75rem;border-bottom:1.5px solid #62656c;padding-bottom:6px}
+.ph.wf .c i,.ph.wf .r{background:none;border:1px dashed #62656c}
+.ph.wf .b{background:none;color:#a7a59e;border:1.5px dashed #62656c}
+.steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr)}
+.steps li{counter-increment:s;padding:0 18px 0 0;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--accink);font-weight:700;margin-bottom:18px;position:relative;z-index:1}
+.steps li::after{content:"";position:absolute;left:38px;right:0;top:19px;height:1px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:1.25rem;margin-bottom:8px}.steps p{color:var(--mute);font-size:.95rem}
+.skills{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:clamp(24px,4vw,56px)}
+.skills h3{font-size:1.5rem;padding-bottom:14px;border-bottom:1px solid var(--acc);margin-bottom:8px}
+.skills ul{list-style:none;padding:0}.skills li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--mute);transition:color .2s,padding .2s}
+.skills li:hover{color:var(--ink);padding-left:8px}
+.philosophy blockquote{font-size:clamp(1.7rem,3.8vw,3.1rem);max-width:21em;font-style:italic}
+.links{list-style:none;padding:0;margin:0 0 40px;max-width:640px}
+.links li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.links span{color:var(--mute)}.links a{text-decoration:none;transition:color .2s}.links a:hover{color:var(--acc)}
+footer{display:flex;justify-content:space-between;padding:28px var(--pad);border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(1000px,100%);max-width:100%;height:100%;max-height:100%;margin:0 0 0 auto;animation:slide .35s cubic-bezier(.2,.8,.2,1)}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+@keyframes slide{from{transform:translateX(40px);opacity:0}}
+.case-in{padding:clamp(20px,4vw,56px)}
+.close{position:sticky;top:0;float:right;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:10px 20px;font-weight:600;cursor:pointer}
+.case-in h2{font-size:clamp(2.2rem,5vw,3.8rem);margin:6px 0 8px}
+.case-in .cat{color:var(--acc)}
+.case-in section{padding:28px 0;border-top:1px solid var(--line);margin-top:28px;display:grid;grid-template-columns:200px 1fr;gap:24px}
+.case-in section>h3{font-size:1.1rem;color:var(--mute);font-family:var(--sans);font-weight:500}
+.case-in p,.case-in li{color:#d4d1c9;max-width:42em}
+.case-in ul{padding-left:1.1em}.case-in li+li{margin-top:6px}
+.case-in ul.flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.flow li{background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:6px 16px;font-size:.9rem;margin:0!important}
+.flow li+li::before{content:"›";margin-right:10px;color:var(--acc)}
+.shots{display:flex;gap:18px;flex-wrap:wrap}
+.shots figure{display:grid;gap:8px}.shots figcaption{font-size:.85rem;color:var(--mute)}
+.dec h4{font-family:var(--serif);font-size:1.15rem;font-weight:500;margin-bottom:2px}
+.dec>div+div{margin-top:16px}
+.prop{border-left:3px solid var(--acc);padding-left:14px;font-size:.95rem;margin-top:16px}
+@media(max-width:860px){
+.burger{display:block}
+nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:24px var(--pad);background:var(--bg);border-bottom:1px solid var(--line);display:none}
+nav.open{display:flex}
+.hero,.two,.proj,.skills{grid-template-columns:1fr}
+.hero{min-height:0}.hero-art{height:400px;max-width:360px;margin:0 auto;width:100%}
+.proj:nth-child(even) .pv{order:0}
+.steps{grid-template-columns:1fr;gap:28px}.steps li::after{left:19px;top:38px;bottom:-28px;width:1px;height:auto;right:auto}
+.case-in section{grid-template-columns:1fr;gap:12px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* v2: clearer project cards and mockups */
+.proj{display:grid;grid-template-columns:1.1fr .9fr;cursor:default;gap:clamp(24px,5vw,64px);padding:clamp(22px,3.5vw,44px)}
+.proj:hover{transform:none}
+.ptxt h3{font-size:clamp(2rem,3.6vw,2.9rem)}
+.proj .what{color:var(--ink);font-size:1.12rem;margin-bottom:18px}
+.proj dl{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin-bottom:18px;font-size:.97rem}
+.proj dt{color:var(--acc);font-weight:600}.proj dd{color:var(--mute)}
+.feat{display:flex;flex-wrap:wrap;gap:8px}
+.feat i{font-style:normal;font-size:.82rem;border:1px solid var(--line);padding:3px 12px;border-radius:99px;color:var(--ink)}
+.act{display:flex;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
+.act .tag{margin:0}
+.pv{cursor:pointer;padding:34px 10px;background:linear-gradient(160deg,#23252a,#15161a)}
+.pv .ph{transition:transform .3s}.pv:hover .ph{transform:translateY(-6px)}
+.ph{width:225px;min-height:400px;gap:10px;padding:18px 14px;font-size:.8rem;border-radius:30px}
+.ph h4{font-size:1.25rem;padding-bottom:2px}
+.ph .c i{font-size:.72rem;padding:4px 10px}
+.ph .bigno{background:#16171a;color:#f1eee7;border-radius:14px;padding:12px;text-align:center}
+.ph .bigno b{display:block;font:600 2rem var(--serif);color:var(--acc);line-height:1.2}
+.ph .bigno small{display:block;font-size:.7rem;color:#a7a59e}
+.ph .r{display:flex;gap:10px;align-items:center;padding:9px 10px;font-size:.8rem}
+.ph .r b{display:block;font-weight:600;font-size:.82rem}
+.ph .r small{font-size:.7rem}
+.ph .av{flex:none;width:30px;height:30px;border-radius:50%;background:#c9c4b6}
+.ph .b{padding:11px;font-size:.85rem;border-radius:12px}
+.ph.wf .bigno{background:none;border:1px dashed #62656c}.ph.wf .bigno b{color:#a7a59e}
+.ph.wf .av{background:#3a3d43}
+.case-in .lead2{font-size:1.2rem;color:var(--ink);max-width:38em;margin-top:6px}
+.case-in ol.flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;counter-reset:f}
+.case-in ol.flow li{counter-increment:f}
+.case-in ol.flow li::before{content:counter(f);margin-right:8px;color:var(--acc);font-weight:700}
+.case-in ol.flow li+li::before{content:counter(f)}
+.case-in section.full{grid-template-columns:1fr}
+.hint{color:var(--mute)!important}
+.pair{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.pair .shots{flex-wrap:nowrap}
+.pcap h4{font:500 1.5rem var(--serif);margin-bottom:6px}
+.pair .ph{width:200px;min-height:360px}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.proj dl{grid-template-columns:1fr;gap:2px}.proj dt{margin-top:8px}.pair{grid-template-columns:1fr}.pair .shots{overflow-x:auto;padding-bottom:6px}.pair .ph{width:180px}}
+/* v3: showcase composition */
+.proj{display:block;padding:0;background:none;border:0;border-radius:0}
+.proj:hover{border-color:transparent}
+.showwrap{container-type:inline-size;cursor:pointer;border-radius:34px;display:block}
+.showwrap:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.show{position:relative;overflow:hidden;aspect-ratio:1.5;border-radius:34px;font-size:1.15cqw;color:#23222b;background:linear-gradient(125deg,#e9e7f1,#f8f7fc 45%,#e2e0ec);isolation:isolate;line-height:1.3}
+.show::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,transparent calc(100% - 3px),#fff 0),linear-gradient(transparent calc(100% - 3px),#fff 0);background-size:11.5% 16%;opacity:.9}
+.show::after{content:"";position:absolute;right:5%;bottom:10%;width:11%;aspect-ratio:1;border-radius:1.2em;background:var(--ac);opacity:.9;z-index:0}
+.w{position:absolute;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border-radius:2em;padding:1.6em;box-shadow:0 2em 3.5em -1.5em rgba(50,40,100,.3),inset 0 0 0 1px #fff;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.w1{left:-4%;top:6%;width:48%;height:50%;z-index:1}
+.w3{left:-3%;top:56%;width:50%;height:56%;z-index:2}
+.w2{left:41%;top:20%;width:64%;height:60%;z-index:3;display:grid;grid-template-columns:20% 1fr;gap:1.4em;padding:0}
+.showwrap:hover .w1{transform:translate(-.8em,-.6em)}.showwrap:hover .w3{transform:translate(-.6em,.8em)}.showwrap:hover .w2{transform:translate(.8em,-.4em)}
+.wtop{display:flex;gap:.8em;justify-content:flex-end;align-items:center;margin-bottom:1.2em}
+.pl{font-size:.85em;padding:.35em 1em;border-radius:99px;background:#fff;border:1px solid #e6e3ef}.pl.g{width:1.6em;height:1.6em;padding:0}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:1em;margin-bottom:1.2em}
+.mc,.bc,.tile{background:#fff;border-radius:1.2em;padding:1em;box-shadow:0 0 0 1px #eeecf5}
+.mc b,.tile b{display:block;font-size:1em;margin-top:.7em}.mc small,.tile small,.bc small{display:block;font-size:.8em;color:#7b7890}
+.ico{display:grid;place-items:center;width:2.4em;height:2.4em;border-radius:.8em;color:#fff;font-weight:700;font-size:1em}
+.h0{background:var(--ac)}.h1{background:#e8a33d}.h2{background:#d85c7a}.h3{background:#2b2a33}
+.bigc{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.bc b{font-size:1.05em;display:block}.bc p{font-size:.82em;color:#55536a;margin-top:.7em}
+.wt{margin-right:auto;font:600 1.5em var(--serif)}.bt{font-size:.85em;padding:.5em 1.1em;background:#fff;border-radius:.9em;box-shadow:0 0 0 1px #eeecf5}
+.hero2{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin-bottom:1.1em}
+.hp{border-radius:1.2em;padding:1.2em;min-height:8em;display:flex;flex-direction:column;justify-content:flex-end;background:#d9d5ea;color:#2b2a33}
+.hp.a{background:#2b2a33;color:#fff}.hp small{font-size:.8em;opacity:.8}.hp b{font:600 2em var(--serif);line-height:1.15}
+.pg{height:.5em;border-radius:9px;background:#dcd9e8}.pg i{display:block;height:100%;border-radius:9px;background:var(--ac)}
+.pgl{display:flex;justify-content:space-between;font-size:.8em;color:#7b7890;margin:.5em 0 1.2em}
+.dt,.tb{display:flex;gap:.6em;background:#f1eff8;border-radius:1em;padding:.4em;font-size:.9em;margin-bottom:1em}
+.dt span,.tb span{flex:1;text-align:center;padding:.5em;border-radius:.8em;color:#55536a}
+.dt .on,.tb .on{background:#fff;color:var(--ac);font-weight:600;box-shadow:0 0 0 1px #e6e3ef}
+.tb{display:inline-flex}.tb span{flex:none;padding:.5em 1.2em}
+.pls{display:grid;grid-template-columns:repeat(3,1fr);gap:.8em}
+.pls span{font-size:.82em;background:#fff;border-radius:.9em;padding:.8em;box-shadow:0 0 0 1px #eeecf5}
+.pls i{display:inline-block;width:.7em;height:.7em;border-radius:50%;background:var(--ac);margin-right:.5em}.pls em{display:block;font-style:normal;font-weight:600;margin-top:.2em}
+aside{background:rgba(245,243,251,.9);padding:1.6em 1.2em;border-right:1px solid #ebe8f3}
+.lg{display:flex;align-items:center;gap:.6em;font-weight:700;font-size:1em;margin-bottom:1.6em}.lg span{width:1.8em;height:1.8em;border-radius:50%;background:var(--ac);flex:none}
+.ni{display:flex;align-items:center;gap:.7em;padding:.6em .7em;border-radius:.8em;font-size:.85em;color:#55536a;margin-bottom:.3em}.ni i{width:.9em;height:.9em;border-radius:.3em;border:1.5px solid #9a97ad}
+.ni.on{background:#e7e1fb;color:var(--ac);font-weight:600}.ni.on i{border-color:var(--ac)}
+.mn{padding:1.6em 1.6em 1em 0}
+.sr{background:#fff;border-radius:.9em;padding:.8em 1.1em;font-size:.85em;color:#9a97ad;box-shadow:0 0 0 1px #eeecf5;margin-bottom:1.4em}
+.mn h5{font:500 1.7em var(--serif);margin-bottom:.7em}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:1em}
+.tile{text-align:center;display:flex;flex-direction:column;align-items:center;padding:1.3em .7em}.tile .ico{width:3.4em;height:3.4em;font-size:1.3em;border-radius:1em}
+.tile small{margin-top:.6em;background:#f1eff8;border-radius:.6em;padding:.2em .8em}
+.showwrap.big{margin:26px 0 8px}
+.pinfo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);padding:26px 6px 0}
+.pinfo h3{font-size:clamp(2rem,3.6vw,2.9rem);margin:8px 0 10px}
+.pinfo .what{color:var(--mute);margin:0}
+.proj+.proj{margin-top:70px}
+.projects{gap:0}
+@media(max-width:860px){
+.pinfo{grid-template-columns:1fr}
+.show{aspect-ratio:1/1.05;font-size:2.1cqw}
+.w1{display:none}
+.w2{left:8%;top:6%;width:100%;height:50%;grid-template-columns:24% 1fr}
+.w3{left:-4%;top:52%;width:80%;height:52%}
+.tl{grid-template-columns:repeat(2,1fr)}.tile:nth-child(n+3){display:none}
+}
+.edu{margin-top:32px;padding-top:22px;border-top:1px solid var(--line)}.edu h3{font-size:1.25rem;margin-bottom:8px;color:var(--ink)}.edu p{color:var(--mute)}.edu b{color:var(--ink);font-weight:600}.edu span{color:var(--acc);font-size:.92rem}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top">
+  <a class="brand" href="#home" aria-label="Prem Shah, home">Prem Shah</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="avail"><i></i>Open to UI/UX Design Opportunities</p>
+    <h1>Designing Digital Experiences That Feel <em>Simple, Clear</em> &amp; Human.</h1>
+    <p class="lead">Hi, I'm Prem Shah — an aspiring UI/UX Designer passionate about creating meaningful digital experiences through thoughtful design and creative problem-solving.</p>
+    <div class="cta"><a class="btn" href="#projects">View My Work</a><a class="btn btn-ghost" href="#contact">Let's Connect</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="sheet wire"><b></b><span></span><span></span><span class="s"></span><div class="row"><u></u><u></u></div><div class="bar"></div></div>
+    <div class="sheet ui"><b>Discover</b><div class="chips"><i>Design</i><i>Coding</i><i>Music</i></div><div class="card"></div><div class="card"></div><div class="bar">Book a session</div></div>
+    <p class="cap">Rough idea on the left. Clear interface on the right.</p>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <h2>About me</h2>
+  <div class="two">
+    <p class="big">I'm drawn to the small decisions that make an app feel easy: a label that says exactly what it does, a screen that shows only what you need next.</p>
+    <div class="prose">
+      <p>I'm a fresher currently pursuing a Diploma in Computer Science Engineering, and I'm building my career in UI/UX design. I'm curious about how people think when they use a product. I like starting with the user's problem, sketching a few ideas, and shaping the best one into something simple and clear.</p>
+      <p>I understand visual design basics such as hierarchy, spacing, contrast and typography. I also know HTML, CSS and JavaScript, so I think about how a design will actually be built and how it behaves on different screens.</p>
+      <p>I'm still growing, I welcome feedback, and I enjoy working with others to improve an idea.</p>
+      <div class="edu"><h3>Education</h3><p><b>Diploma in Computer Science Engineering</b><br>Delhi Skill and Entrepreneurship University (DSEU)<br><span>Currently pursuing</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projects">
+  <h2>Featured projects</h2>
+  <p class="note">All three are self-initiated concept projects, not client work. Each card explains the problem and the solution. Open the case study for the full story.</p>
+  <div class="projects" id="projectList"></div>
+</section>
+
+<section class="sec" id="process">
+  <h2>How I work</h2>
+  <ol class="steps">
+    <li><h3>Understand the problem</h3><p>Who is struggling, with what, and why does it matter?</p></li>
+    <li><h3>Research &amp; explore</h3><p>Look at existing apps, list user needs and compare ideas before choosing one.</p></li>
+    <li><h3>Wireframe &amp; structure</h3><p>Sketch low-fidelity screens and map the flow with no colour to distract.</p></li>
+    <li><h3>Visual design</h3><p>Apply type, colour, spacing and hierarchy so the structure is easy to read.</p></li>
+    <li><h3>Review &amp; improve</h3><p>Check the flow against the goals, ask for feedback and refine.</p></li>
+  </ol>
+</section>
+
+<section class="sec" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Design</h3><ul><li>UI Design Fundamentals</li><li>Wireframing</li><li>User-Centered Design</li><li>Responsive Design</li><li>Visual Design Principles</li><li>Basic Prototyping Concepts</li></ul></div>
+    <div><h3>Development</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git &amp; GitHub</li><li>Basic Python</li></ul></div>
+    <div><h3>Soft skills</h3><ul><li>Creative Thinking</li><li>Problem Solving</li><li>Communication</li><li>Attention to Detail</li><li>Adaptability</li><li>Team Collaboration</li><li>Time Management</li><li>Quick Learning</li><li>Critical Thinking</li><li>Creativity</li><li>Analytical Thinking</li></ul></div>
+  </div>
+</section>
+
+<section class="sec philosophy">
+  <blockquote>Good design is not only about how something looks. It's about how easily people can understand it, use it and achieve their goals.</blockquote>
+</section>
+
+<section class="sec contact" id="contact">
+  <h2>Have an Idea? Let's Create Something Meaningful.</h2>
+  <ul class="links">
+    <li><span>WhatsApp</span><a href="https://wa.me/919310027885" rel="noopener" target="_blank">+91 93100 27885</a></li>
+    <li><span>Email</span><a href="mailto:YOUR-EMAIL@example.com">[YOUR EMAIL]</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/prem-shah-964a63394" rel="noopener" target="_blank">linkedin.com/in/prem-shah</a></li>
+    <li><span>GitHub</span><a href="https://github.com/YOUR-GITHUB" rel="noopener" target="_blank">[YOUR GITHUB URL]</a></li>
+  </ul>
+  <a class="btn" href="https://wa.me/919310027885?text=Hi%20Prem%2C%20I%20saw%20your%20portfolio." rel="noopener" target="_blank">Chat on WhatsApp</a>
+</section>
+</main>
+
+<footer><p>&copy; <span id="yr"></span> Prem Shah</p><a href="#top">Back to top</a></footer>
+
+<dialog id="case" aria-labelledby="caseTitle"><div class="case-in" id="caseBody"></div></dialog>
+<script>
+'use strict';
+/* All project content lives here. Edit the text freely. Screens use sample content (concept project). */
+const SH={
+skillswap:{ac:'#7c5cf0',brand:'SkillSwap',nav:['Home','Discover','Sessions','Messages','Profile'],act:1,
+ minis:['Design','Coding','Music'],minisub:'Browse skills',
+ cards:[['Guitar for beginners','Taught by Riya · Music','Learn chords and simple songs in four relaxed sessions.'],['Intro to Python','Taught by Arjun · Coding','Write your first small programs with a patient peer.']],
+ title:'Discover skills',tabs:['All','Design','Coding','Music'],tiles:[['Guitar basics','Music'],['Intro to Python','Coding'],['Spoken French','Languages'],['Photo editing','Design']],
+ btns:['Message','Save'],hero:[['Teaches','Guitar'],['Wants to learn','Photo editing']],prog:['Free this week',40,'Weekday evenings'],dtabs:['About','Skills','Availability'],pills:[['Mon','6 PM'],['Tue','7 PM'],['Wed','6 PM']],dtitle:"Riya's profile"},
+budgetbuddy:{ac:'#2f9a68',brand:'BudgetBuddy',nav:['Home','Expenses','Budget','Categories','Goals'],act:1,
+ minis:['Food','Travel','Books'],minisub:'This month',
+ cards:[['Lunch with friends','₹250 · Food','Added today with three taps.'],['Bus pass','₹600 · Travel','Monthly pass for college travel.']],
+ title:'Spending',tabs:['This month','Last month'],tiles:[['Food','₹2,400 spent'],['Travel','₹1,600 spent'],['Books','₹900 spent'],['Other','₹900 spent']],
+ btns:['Export','Add'],hero:[['Left to spend','₹4,200'],['Budget used','58%']],prog:['Monthly budget',58,'₹10,000'],dtabs:['Overview','Categories','Goals'],pills:[['Food','₹2,400'],['Travel','₹1,600'],['Goal','₹6,000']],dtitle:'This month'},
+queueless:{ac:'#3b6fe0',brand:'QueueLess',nav:['Home','Doctors','Appointments','Queue','Reminders'],act:1,
+ minis:['General','Dental','Eye'],minisub:'Find a doctor',
+ cards:[['Dr. Sharma','General physician','Next free slot today at 10:30 AM.'],['Dr. Iyer','Dentist','Next free slot today at 11:00 AM.']],
+ title:'Find a doctor',tabs:['All','General','Dental','Eye'],tiles:[['Dr. Sharma','General'],['Dr. Iyer','Dental'],['Dr. Nair','Eye'],['Dr. Khan','Child care']],
+ btns:['Share','Directions'],hero:[['Your token','14'],['Now serving','11']],prog:['Queue progress',78,'3 ahead of you'],dtabs:['Token','Queue','Reminder'],pills:[['Visit','10:30 AM'],['Remind','30 min'],['Status','Waiting']],dtitle:'Today'}
+};
+const ico=(t,i)=>`<span class="ico h${i%4}">${esc(t[0])}</span>`;
+const show=p=>{const s=p.sh;return `<div class="show" style="--ac:${s.ac}" role="img" aria-label="${p.title} concept screens">
+<div class="w w1"><div class="wtop"><span class="pl">Recent</span><span class="pl g"></span></div>
+ <div class="mini">${s.minis.map((m,i)=>`<div class="mc">${ico(m,i)}<b>${esc(m)}</b><small>${esc(s.minisub)}</small></div>`).join('')}</div>
+ <div class="bigc">${s.cards.map(c=>`<div class="bc"><b>${esc(c[0])}</b><small>${esc(c[1])}</small><p>${esc(c[2])}</p></div>`).join('')}</div></div>
+<div class="w w3"><div class="wtop"><b class="wt">${esc(s.dtitle)}</b><span class="bt">${esc(s.btns[0])}</span><span class="bt">${esc(s.btns[1])}</span></div>
+ <div class="hero2"><div class="hp a"><small>${esc(s.hero[0][0])}</small><b>${esc(s.hero[0][1])}</b></div><div class="hp"><small>${esc(s.hero[1][0])}</small><b>${esc(s.hero[1][1])}</b></div></div>
+ <div class="pg"><i style="width:${s.prog[1]}%"></i></div><div class="pgl"><span>${esc(s.prog[0])}</span><span>${esc(s.prog[2])}</span></div>
+ <div class="dt">${s.dtabs.map((t,i)=>`<span class="${i?'':'on'}">${esc(t)}</span>`).join('')}</div>
+ <div class="pls">${s.pills.map(x=>`<span><i></i>${esc(x[0])} <em>${esc(x[1])}</em></span>`).join('')}</div></div>
+<div class="w w2"><aside><div class="lg"><span></span>${esc(s.brand)}</div>${s.nav.map((n,i)=>`<div class="ni${i===s.act?' on':''}"><i></i>${esc(n)}</div>`).join('')}</aside>
+ <div class="mn"><div class="sr">Search…</div><h5>${esc(s.title)}</h5><div class="tb">${s.tabs.map((t,i)=>`<span class="${i?'':'on'}">${esc(t)}</span>`).join('')}</div>
+ <div class="tl">${s.tiles.map((t,i)=>`<div class="tile">${ico(t[0],i)}<b>${esc(t[0])}</b><small>${esc(t[1])}</small></div>`).join('')}</div></div></div></div>`};
+const P = [
+{ id:'skillswap', sh:SH.skillswap, title:'SkillSwap', cat:'Mobile App / UX Case Study',
+  what:'An app where students teach a skill they know and learn a skill they want, from each other.',
+  problem:'Students want to learn from peers, but there is no simple place to find them and book a time.',
+  solution:'A clear home screen to discover skills, short profiles, and booking in one screen.',
+  features:['Discover skills','Search partners','User profiles','Skill categories','Session booking'],
+  audience:'College and university students who want to learn practical skills from other students.',
+  needs:['See which skills are available quickly','Find the right person without endless scrolling','Know a little about the person before booking','Book a session in very few steps'],
+  goals:['Make skill discovery the first thing users see','Keep profiles short and easy to scan','Book a session in three taps or fewer'],
+  flow:['Open app','Browse skills','Open a profile','Pick a time','Confirm'],
+  screens:[
+   {h:'Discover',cap:'Discover',note:'Users start here. Categories and a search bar help them reach a skill fast.',c:['Design','Coding','Music','Languages'],r:[['Guitar for beginners','Taught by Riya · Music'],['Intro to Python','Taught by Arjun · Coding'],['Spoken French basics','Taught by Meera · Languages']],b:'Find a partner'},
+   {h:'Profile',cap:'Profile',note:'A short profile: what they teach, what they want to learn, and when they are free.',r:[['Teaches','Guitar basics'],['Wants to learn','Photo editing'],['Free','Weekday evenings']],b:'Book a session'},
+   {h:'Pick a time',cap:'Booking',note:'Choose a day and time, then confirm. Nothing else on the screen.',c:['Mon','Tue','Wed'],r:[['6:00 PM','Guitar basics · 1 hour'],['7:00 PM','Guitar basics · 1 hour']],b:'Confirm session'}],
+  decisions:[['Discovery comes first','Categories and search are at the top of the home screen, so people start from "what do I want to learn?".'],['Short profiles','Only three things are shown: what they teach, what they want to learn and when they are free. Less to read means a faster decision.'],['One-screen booking','Time and confirmation are on the same screen so users always know where they are.']],
+  learned:'I learned to plan the user flow before drawing screens, and that removing a feature can improve a design more than adding one.' },
+{ id:'budgetbuddy', sh:SH.budgetbuddy, title:'BudgetBuddy', cat:'Finance / Mobile App',
+  what:'A simple app that helps students track their daily spending and stay within a monthly budget.',
+  problem:'Most budgeting apps feel complicated, so students stop noting expenses and lose track of money.',
+  solution:'One big number showing money left, and adding an expense in about three taps.',
+  features:['Expense tracking','Monthly budget','Categories','Transaction history','Savings goals'],
+  audience:'Students who live on a small monthly allowance and want to spend more carefully.',
+  needs:['Add an expense in a few seconds','See how much money is left this month','Know where the money is going','Stay motivated to save'],
+  goals:['Make "Add expense" the easiest action','Show money left before anything else','Use plain words, not finance jargon'],
+  flow:['Open app','See money left','Tap add','Enter amount and category','Save'],
+  screens:[
+   {h:'This month',cap:'Home',note:'The biggest number is money left. The main button is always "Add expense".',big:['Left to spend','₹4,200','of ₹10,000 budget'],r:[['Food','₹2,400 spent'],['Travel','₹1,600 spent']],b:'+ Add expense'},
+   {h:'Add expense',cap:'Add expense',note:'Amount, category, optional note, save. Categories are tap chips, not a dropdown.',big:['Amount','₹250',''],c:['Food','Travel','Books','Other'],r:[['Note','Lunch with friends']],b:'Save expense'},
+   {h:'History & goal',cap:'History',note:'Recent spending in one list, plus a savings goal to keep users motivated.',r:[['Lunch','₹250 · Food'],['Bus pass','₹600 · Travel'],['Goal: New laptop','₹6,000 of ₹20,000']],b:'Edit goal'}],
+  decisions:[['One main action','"Add expense" is the only strong button on the home screen, so users never hunt for it.'],['Money left, not money spent','"Can I afford this?" is the real question, so the remaining amount is the biggest thing on screen.'],['Category chips','Chips are quick to tap with a thumb and easier than a dropdown list.']],
+  learned:'I learned that visual hierarchy is a UX tool: choosing which number is largest decides what the user does next.' },
+{ id:'queueless', sh:SH.queueless, title:'QueueLess', cat:'Healthcare / Mobile App',
+  what:'An app to book a doctor appointment and see your place in the clinic queue.',
+  problem:'Patients wait for a long time at clinics without knowing when they will be called.',
+  solution:'Book online, get a digital token, and check the queue status from your phone.',
+  features:['Doctor discovery','Appointment booking','Digital token','Queue status','Reminders'],
+  audience:'Patients visiting clinics, including older people who need large, clear screens.',
+  needs:['Find a suitable doctor quickly','Book without calling the clinic','Know the queue position','Get a reminder before the appointment'],
+  goals:['Use large readable text and strong contrast','Show queue status in one glance','Keep every flow short and calm'],
+  flow:['Find a doctor','Choose a time','Get a token','Check the queue','Get a reminder'],
+  screens:[
+   {h:'Find a doctor',cap:'Doctor discovery',note:'Doctors listed by speciality with the next free time visible up front.',c:['General','Dental','Eye'],r:[['Dr. Sharma','General physician · Next 10:30 AM'],['Dr. Iyer','Dentist · Next 11:00 AM']],b:'Book appointment'},
+   {h:'Your token',cap:'Digital token',note:'On visit day the token and "now serving" number are the main things, so they are the biggest.',big:['Your token','14','Now serving: 11'],r:[['Appointment','Today, 10:30 AM']],b:'View queue'},
+   {h:'Reminder',cap:'Reminder',note:'Reminders are part of booking, not a hidden setting.',r:[['Remind me','30 minutes before'],['Clinic','Add address here']],b:'Save reminder'}],
+  decisions:[['Token as the main screen','On visit day, the token and "now serving" number are all most people need, so they get the most space.'],['Large type and strong contrast','Healthcare users vary in age and ability, so readability comes before decoration.'],['Reminders inside booking','A reminder is offered during booking so people do not have to find it later.']],
+  learned:'I learned to design for stressful situations. Calm and predictable screens matter more than clever ones.' }
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const phone=(s,wf)=>`<div class="ph${wf?' wf':''}" role="img" aria-label="${wf?'Wireframe':'Final UI'}: ${esc(s.cap)}">
+ <h4>${esc(s.h)}</h4>
+ ${s.big?`<div class="bigno"><small>${esc(s.big[0])}</small><b>${esc(s.big[1])}</b><small>${esc(s.big[2])}</small></div>`:''}
+ ${s.c?`<div class="c">${s.c.map(x=>`<i>${esc(x)}</i>`).join('')}</div>`:''}
+ ${s.r.map(r=>`<div class="r"><span class="av"></span><div><b>${esc(r[0])}</b><small>${esc(r[1])}</small></div></div>`).join('')}
+ <div class="b">${esc(s.b)}</div></div>`;
+const list=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+
+document.getElementById('projectList').innerHTML=P.map(p=>`
+<article class="proj">
+ <div class="showwrap" data-id="${p.id}" role="button" tabindex="0" aria-label="Open ${p.title} case study">${show(p)}</div>
+ <div class="pinfo">
+  <div><span class="cat">${esc(p.cat)}</span><h3>${p.title}</h3><p class="what">${esc(p.what)}</p>
+   <div class="act"><button class="btn btn-sm" data-id="${p.id}">View case study</button><span class="tag">Concept project</span></div></div>
+  <div><dl><dt>Problem</dt><dd>${esc(p.problem)}</dd><dt>My solution</dt><dd>${esc(p.solution)}</dd></dl>
+  <div class="feat">${p.features.map(f=>`<i>${esc(f)}</i>`).join('')}</div></div>
+ </div>
+</article>`).join('');
+document.getElementById('projectList').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset.id)openCase(e.target.dataset.id)});
+
+const dlg=document.getElementById('case'),body=document.getElementById('caseBody');
+function openCase(id){
+ const p=P.find(x=>x.id===id);
+ body.innerHTML=`<button class="close" data-close>Close</button>
+ <span class="cat">${esc(p.cat)}</span><h2 id="caseTitle">${p.title}</h2>
+ <p class="lead2">${esc(p.what)}</p><div class="showwrap big">${show(p)}</div>
+ <p class="prop">This is a self-initiated concept project, not a client project. The screens are my own mockups with sample content. I have not claimed any user research or testing results.</p>
+ <section><h3>The problem</h3><p>${esc(p.problem)}</p></section>
+ <section><h3>Who is it for?</h3><p>${esc(p.audience)}</p></section>
+ <section><h3>What users need</h3>${list(p.needs)}</section>
+ <section><h3>My design goals</h3>${list(p.goals)}</section>
+ <section><h3>User flow</h3><ol class="flow">${p.flow.map(f=>`<li>${esc(f)}</li>`).join('')}</ol></section>
+ <section class="full"><h3>From wireframe to final design</h3>
+  <p class="hint">Left is the rough wireframe (structure only). Right is the final UI (type, colour, spacing added).</p>
+  ${p.screens.map(s=>`<div class="pair"><div class="shots">${phone(s,true)}${phone(s)}</div><div class="pcap"><h4>${esc(s.cap)}</h4><p>${esc(s.note)}</p></div></div>`).join('')}</section>
+ <section><h3>Key design decisions</h3><div class="dec">${p.decisions.map(d=>`<div><h4>${esc(d[0])}</h4><p>${esc(d[1])}</p></div>`).join('')}</div></section>
+ <section><h3>What I learned</h3><p>${esc(p.learned)}</p></section>`;
+ dlg.showModal();dlg.scrollTop=0;document.body.style.overflow='hidden';
+}
+document.getElementById('projectList').addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b)openCase(b.dataset.id)});
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()});
+dlg.addEventListener('close',()=>{document.body.style.overflow=''});
+const burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
